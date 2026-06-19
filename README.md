@@ -1,4 +1,4 @@
-# Jamb – Konzolna igra kockicama u C-u
+# Jamb - Konzolna igra kockicama u C-u
 
 Konzolna implementacija klasične igre Jamb, napisana u C-u. Igrač baca 5 kockica do 3 puta po potezu i popunjava talon kroz tri kolone prema različitim pravilima popunjavanja.
 
@@ -23,8 +23,8 @@ Igra se završava kada su sva polja talona popunjena.
 
 | Red | Opis | Bodovi |
 |-----|------|--------|
-| 1–6 | Zbir kockica sa datom vrednošću | Zbir odgovarajućih kockica |
-| S | Zbir redova 1–6 | Računa se automatski |
+| 1-6 | Zbir kockica sa datom vrednošću | Zbir odgovarajućih kockica |
+| S | Zbir redova 1-6 | Računa se automatski |
 | Kenta | Skala (svih 5 različitih vrednosti) | 66 / 56 / 46 zavisno od broja bacanja |
 | Ful | Pun dom (par + trojka) | 3×(trojka) + 2×(par) + 30 |
 | Poker | Četiri iste kockice | 4×(vrednost) + 40 |
@@ -34,8 +34,8 @@ Igra se završava kada su sva polja talona popunjena.
 
 Talon se interno čuva u dva različita oblika zavisno od broja popunjenih polja:
 
-- **Retka matrica (CSC format)** – koristi se kada je popunjeno 14 ili manje polja. Čuva samo neprazne ćelije kroz nizove pokazivača kolona (`c`), indeksa redova (`r`) i vrednosti (`v`), sa dinamičkom alokacijom memorije pomoću `realloc`.
-- **Obična 2D matrica** – automatski se koristi kada se popuni više od 14 polja, pri čemu se retka matrica konvertuje u standardni `int[11][3]` niz radi jednostavnijeg pristupa.
+- **Retka matrica (CSC format)** - koristi se kada je popunjeno 14 ili manje polja. Čuva samo neprazne ćelije kroz nizove pokazivača kolona (`c`), indeksa redova (`r`) i vrednosti (`v`), sa dinamičkom alokacijom memorije pomoću `realloc`.
+- **Obična 2D matrica** - automatski se koristi kada se popuni više od 14 polja, pri čemu se retka matrica konvertuje u standardni `int[11][3]` niz radi jednostavnijeg pristupa.
 
 ## Generisanje slučajnih brojeva
 
@@ -77,4 +77,4 @@ jamb_pravi/
 
 ## Predmet
 
-Proceduralno programiranje – Elektrotehnički fakultet, Univerzitet u Beogradu
+Proceduralno programiranje - Elektrotehnički fakultet, Univerzitet u Beogradu
