@@ -1,0 +1,8 @@
+﻿  Source.c
+C:\Users\doki\Desktop\jamb_pravi\jamb_pravi\Source.c(1051,13): warning C4477: 'scanf' : format string '%d' requires an argument of type 'int *', but variadic argument 1 has type 'short *'
+C:\Users\doki\Desktop\jamb_pravi\jamb_pravi\Source.c(1051,13): message : consider using '%hd' in the format string
+C:\Users\doki\Desktop\jamb_pravi\jamb_pravi\Source.c(982,6): warning C4101: 'konacan_broj_poteza': unreferenced local variable
+C:\Users\doki\Desktop\jamb_pravi\jamb_pravi\Source.c(922,13): warning C4101: 'j': unreferenced local variable
+C:\Users\doki\Desktop\jamb_pravi\jamb_pravi\Source.c(922,10): warning C4101: 'i': unreferenced local variable
+C:\Users\doki\Desktop\jamb_pravi\jamb_pravi\Source.c(922,6): warning C4101: 'vr': unreferenced local variable
+  jamb_pravi.vcxproj -> C:\Users\doki\Desktop\jamb_pravi\x64\Debug\jamb_pravi.exe
